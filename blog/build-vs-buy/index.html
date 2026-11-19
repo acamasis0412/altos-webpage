@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Build or Buy? When Custom Software Is Worth It (and When It Isn't) | Altos</title>
+  <meta name="description" content="Should you buy off-the-shelf software or build something custom? When buying makes sense, when building makes sense, why the answer is often both, and a quick test to decide." />
+  <meta name="keywords" content="build vs buy software, custom software vs off-the-shelf, should I build custom software, off-the-shelf software, custom software worth it, software integration, Altos" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="Al Camasis" />
+  <link rel="canonical" href="https://altos.systems/blog/build-vs-buy/" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#16324F" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Altos Systems" />
+  <meta property="og:title" content="Build or Buy? When Custom Software Is Worth It (and When It Isn't)" />
+  <meta property="og:description" content="When buying off-the-shelf makes sense, when building custom makes sense, and why the answer is often both." />
+  <meta property="og:url" content="https://altos.systems/blog/build-vs-buy/" />
+  <meta property="og:image" content="https://altos.systems/assets/blog-build-vs-buy-og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-11-19" />
+  <meta property="article:author" content="Al Camasis" />
+  <meta property="article:section" content="Guide" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Build or Buy? When Custom Software Is Worth It (and When It Isn't)" />
+  <meta name="twitter:description" content="When buying off-the-shelf makes sense, when building custom makes sense, and a quick test to decide." />
+  <meta name="twitter:image" content="https://altos.systems/assets/blog-build-vs-buy-og.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/assets/tailwind.css" />
+
+  <style>
+    html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .font-display { font-family: 'Sora', system-ui, sans-serif; }
+    :root { --navy: #16324F; --teal: #5FBFAE; }
+    .link-underline { position: relative; }
+    .link-underline::after { content: ''; position: absolute; left: 0; bottom: -3px; height: 2px; width: 100%; background: var(--teal); transform: scaleX(0); transform-origin: left; transition: transform .3s cubic-bezier(.16,1,.3,1); }
+    .link-underline:hover::after { transform: scaleX(1); }
+    .btn-teal { transition: transform .25s cubic-bezier(.16,1,.3,1), box-shadow .25s ease; }
+    .btn-teal:hover { transform: translateY(-2px); box-shadow: 0 16px 30px -12px rgba(95,191,174,.6); }
+
+    /* Article prose */
+    .article { color: #3D5A75; font-size: 1.075rem; }
+    .article > h2 { font-family: 'Sora', sans-serif; color: #16324F; font-weight: 700; font-size: 1.55rem; line-height: 1.25; letter-spacing: -0.01em; margin-top: 2.75rem; margin-bottom: 0.5rem; }
+    .article > p { margin-top: 1.15rem; line-height: 1.8; }
+    .article ul { margin-top: 1.15rem; }
+    .article li { position: relative; padding-left: 1.6rem; margin-top: 0.65rem; line-height: 1.75; }
+    .article li::before { content: ''; position: absolute; left: 3px; top: 0.6em; width: 8px; height: 8px; border-top: 2.5px solid var(--teal); border-left: 2.5px solid var(--teal); transform: rotate(45deg); }
+    .article strong { color: #16324F; font-weight: 600; }
+    .article a { color: #3E9C8B; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+    .article > .lede { font-size: 1.25rem; line-height: 1.7; color: #16324F; }
+    @media (min-width: 640px) { .article > h2 { font-size: 1.75rem; } }
+  </style>
+
+  <!-- Structured data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://altos.systems/blog/build-vs-buy/#post",
+        "headline": "Build or Buy? When Custom Software Is Worth It (and When It Isn't)",
+        "description": "Should you buy off-the-shelf software or build something custom? When buying makes sense, when building makes sense, why the answer is often both, and a quick test to decide.",
+        "image": "https://altos.systems/assets/blog-build-vs-buy-og.png",
+        "datePublished": "2026-11-19",
+        "dateModified": "2026-11-19",
+        "inLanguage": "en",
+        "articleSection": "Guide",
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://altos.systems/blog/build-vs-buy/" },
+        "author": { "@type": "Person", "name": "Al Camasis", "jobTitle": "Founder", "worksFor": { "@type": "Organization", "name": "Altos Systems", "url": "https://altos.systems/" } },
+        "publisher": { "@type": "Organization", "name": "Altos Systems", "url": "https://altos.systems/", "logo": { "@type": "ImageObject", "url": "https://altos.systems/assets/altos-logo.png" } },
+        "keywords": "build vs buy software, custom software vs off-the-shelf, custom software worth it"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Altos", "item": "https://altos.systems/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://altos.systems/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Build or Buy?", "item": "https://altos.systems/blog/build-vs-buy/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-mist text-navy font-body antialiased selection:bg-teal/30 selection:text-navy-deep">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 border-b border-navy/5 bg-mist/80 backdrop-blur-md">
+    <nav class="mx-auto flex max-w-content items-center justify-between px-6 py-4 lg:px-8">
+      <a href="/" aria-label="Altos home" class="flex items-center">
+        <svg width="128" height="34" viewBox="0 0 250 60" fill="none" role="img" aria-label="Altos">
+          <path d="M6 52 L28 8 L50 52" stroke="#16324F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 45 L28 24 L40 45" stroke="#5FBFAE" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="60" y="49" font-family="Sora, sans-serif" font-size="46" font-weight="800" letter-spacing="1" fill="#16324F">LTOS</text>
+        </svg>
+      </a>
+      <div class="hidden items-center gap-9 md:flex">
+        <a href="/#services" class="link-underline text-sm font-medium text-navy/70 hover:text-navy">What we do</a>
+        <a href="/#why" class="link-underline text-sm font-medium text-navy/70 hover:text-navy">Why Altos</a>
+        <a href="/#work" class="link-underline text-sm font-medium text-navy/70 hover:text-navy">Work</a>
+        <a href="/blog/" class="link-underline text-sm font-medium text-navy hover:text-navy">Blog</a>
+        <a href="/#contact" class="btn-teal rounded-full bg-teal px-5 py-2.5 text-sm font-semibold text-navy-deep">Start a project</a>
+      </div>
+      <a href="/blog/" class="text-sm font-semibold text-navy md:hidden">Blog</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="mx-auto max-w-3xl px-6 py-16 lg:px-8 lg:py-24">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="mb-8 text-sm text-navy-muted">
+        <a href="/" class="hover:text-navy">Home</a>
+        <span class="mx-1.5 text-navy/30">/</span>
+        <a href="/blog/" class="hover:text-navy">Blog</a>
+      </nav>
+
+      <!-- Header -->
+      <p class="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-teal-deep">Guide</p>
+      <h1 class="font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-navy sm:text-5xl">
+        Build or Buy? When Custom Software Is Worth It (and When It Isn't)
+      </h1>
+
+      <div class="mt-7 flex items-center gap-3 border-b border-navy/10 pb-8">
+        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-navy font-display text-sm font-bold text-white">AC</span>
+        <div class="text-sm">
+          <div class="font-semibold text-navy">Al Camasis</div>
+          <div class="text-navy-muted">Founder, Altos &middot; <time datetime="2026-11-19">November 19, 2026</time> &middot; 4 min read</div>
+        </div>
+      </div>
+
+      <!-- Body -->
+      <div class="article mt-8">
+        <p class="lede">Once a business outgrows its spreadsheets, the next question is whether to buy an off-the-shelf tool or build something custom. We build custom software for a living, and we still tell people to buy more often than you might expect. Here is how we think about it.</p>
+
+        <h2>When buying makes sense</h2>
+        <ul>
+          <li><strong>The problem is common and already solved.</strong> Accounting, email, payroll, a standard online store. Thousands of businesses need the same thing, and someone has built it well.</li>
+          <li><strong>You can work the way the tool works.</strong> If adjusting your process to fit the software is cheap, adjust.</li>
+          <li><strong>You need it running next week.</strong> Ready-made tools win on speed when the need is urgent and standard.</li>
+        </ul>
+
+        <h2>When building makes sense</h2>
+        <ul>
+          <li><strong>Your process is your edge.</strong> If the way you price, pack, or fulfil orders is what sets you apart, squeezing it into a generic tool means losing it.</li>
+          <li><strong>You are stitching tools together by hand.</strong> Several subscriptions that do not talk to each other, plus daily copy and paste, is exactly the gap custom software fills.</li>
+          <li><strong>Every option needs workarounds.</strong> If nothing on the market fits without hours of manual fixes each week, you are already paying for custom work, just in staff time.</li>
+        </ul>
+
+        <h2>The answer is often both</h2>
+        <p>Most businesses we work with end up somewhere in the middle. They keep the off-the-shelf tools that work, like their webstore and accounting, and build only the missing piece, which is usually the connection between them. That costs far less than replacing everything, and it is far more reliable than copy and paste. We wrote more about that in <a href="/blog/online-store-half-the-system/">Your Online Store Is Only Half the System</a>.</p>
+
+        <h2>A quick test</h2>
+        <p>Ask yourself: if this tool disappeared tomorrow, would another product do the job, or would you have to explain your business from scratch to make anything else work? If another product would do, buy. If you would have to explain your business, that is usually a sign to build.</p>
+
+        <p>If you are not sure which side you are on, tell us what you are trying to solve. We will give you an honest answer, even if it is "buy this instead." And if building does make sense, we broke down the cost in <a href="/blog/custom-software-cost/">What Does Custom Software Actually Cost?</a></p>
+      </div>
+
+      <!-- Author + CTA -->
+      <div class="mt-14 rounded-3xl bg-white p-8 ring-1 ring-navy/10 sm:p-10">
+        <div class="flex items-start gap-4">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-navy font-display text-base font-bold text-white">AC</span>
+          <div>
+            <div class="font-display font-bold text-navy">Al Camasis</div>
+            <p class="mt-1 text-sm leading-relaxed text-navy-muted">Founder of Altos, a full-stack software studio specializing in seamless integrations. Altos builds custom software with a lean, senior, AI-accelerated team.</p>
+          </div>
+        </div>
+        <div class="mt-7 flex flex-wrap items-center gap-4 border-t border-navy/10 pt-7">
+          <a href="/#contact" class="btn-teal rounded-full bg-teal px-7 py-3.5 text-sm font-semibold text-navy-deep">Ask us honestly</a>
+          <a href="/blog/" class="link-underline text-sm font-semibold text-navy">Back to the blog</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-navy/5 bg-mist">
+    <div class="mx-auto flex max-w-content flex-col items-center justify-between gap-6 px-6 py-10 sm:flex-row lg:px-8">
+      <a href="/" class="flex items-center gap-3" aria-label="Altos home">
+        <svg width="110" height="30" viewBox="0 0 250 60" fill="none" role="img" aria-label="Altos">
+          <path d="M6 52 L28 8 L50 52" stroke="#16324F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 45 L28 24 L40 45" stroke="#5FBFAE" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="60" y="49" font-family="Sora, sans-serif" font-size="46" font-weight="800" letter-spacing="1" fill="#16324F">LTOS</text>
+        </svg>
+        <span class="hidden text-sm text-navy-muted sm:inline">Altos Systems</span>
+      </a>
+      <div class="flex items-center gap-8 text-sm">
+        <a href="/#services" class="link-underline text-navy/70 hover:text-navy">What we do</a>
+        <a href="/blog/" class="link-underline text-navy/70 hover:text-navy">Blog</a>
+        <a href="mailto:hello@altos.systems" class="link-underline font-semibold text-navy">Contact</a>
+      </div>
+      <p class="text-xs text-navy-muted">&copy; <span id="year"></span> Altos. It just works.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
